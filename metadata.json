@@ -1,0 +1,6 @@
+{
+  "name": "OralFlag",
+  "description": "Sistem deteksi dini penyakit autoimun berbasis tanda rongga mulut dan rujukan berjenjang BPJS untuk Indonesia.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
